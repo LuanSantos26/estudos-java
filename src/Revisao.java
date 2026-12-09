@@ -31,7 +31,7 @@ public class Revisao {
             System.out.println(" Óleo em dia ");
         }
         if (consumo < 2.5){
-            System.out.println("Consumo alto, verificar sistema de injeção e peneus ");
+            System.out.println("Consumo alto, verificar sistema de injeção e pneus ");
         }else {
             System.out.println("Consumo normal");
         }
