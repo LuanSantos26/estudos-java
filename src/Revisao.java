@@ -22,6 +22,19 @@ public class Revisao {
         System.out.println("Rodou "+kmRodados+ " km desde a troca.");
         System.out.println("Passou de 10 mil km ? "+passouDe10mil);
         System.out.println("Consumo: "+consumo+ " km/l");
+
+        if (kmRodados > 10000) {
+            System.out.println(" Troca de óleo atrasada !");
+        }else if (kmRodados > 8000){
+            System.out.println(" Troca de óleo chegando, agende a revisão !");
+        }else {
+            System.out.println(" Óleo em dia ");
+        }
+        if (consumo < 2.5){
+            System.out.println("Consumo alto, verificar sistema de injeção e peneus ");
+        }else {
+            System.out.println("Consumo normal");
+        }
         sc.close();
     }
 }
