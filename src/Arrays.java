@@ -21,8 +21,8 @@ public class Arrays {
         System.out.println("Segunda quilometragem: " + km[1]);
         for (int i = 0; i < km.length; i++) {
             System.out.println(km[i]);
-            total =  total + km[i];
+            total += km[i];
         }
-        System.out.println(total);
+        System.out.println("Total : "+total);
     }
 }
