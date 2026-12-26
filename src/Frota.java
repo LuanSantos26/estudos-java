@@ -17,9 +17,9 @@
 // Fora da classe, tentar usar o campo dá ERRO e o programa nem roda.
 // ----------------------------------------------------------------------
 
-class CaminhaoFrota {
-    String marca;      // aberto: qualquer um mexe
-    String placa;      // aberto: qualquer um mexe
+ class CaminhaoFrota {
+    String marca;      // aberto: qualquer um mexe////
+      String placa;      // aberto: qualquer um mexe
     private int km;    // TRANCADO: só a classe CaminhaoFrota mexe
 
     // Construtor: monta o caminhão já com os dados (aula do Veiculo)
@@ -37,9 +37,9 @@ public class Frota {      // outra classe: está FORA da CaminhaoFrota
 
         // EXERCÍCIO 1 - ver o erro do private
         // Tire as // da linha abaixo e rode (▶).
-        // c1.km = -500;
+         //c1.km = -500;
         // O que deve acontecer: ERRO, com a mensagem "km has private access in CaminhaoFrota"
-        // (o km é privado dentro da CaminhaoFrota). Depois coloque as // de volta.
+         //(o km é privado dentro da CaminhaoFrota). Depois coloque as // de volta.
 
         // EXERCÍCIO 2 - trancar a placa
         // Lá em cima, coloque private na frente de "String placa;".
