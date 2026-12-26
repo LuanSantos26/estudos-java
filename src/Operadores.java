@@ -1,3 +1,17 @@
+// ======================================================================
+// AULA: OPERADORES, contas e comparações (Semana 1)
+// ======================================================================
+// CONTAS:       +  soma    -  subtrai    *  multiplica    /  divide    %  resto
+// COMPARAÇÕES:  >  maior   <  menor   >= maior ou igual   == igual   != diferente
+//               A resposta de uma comparação é sempre true ou false (boolean).
+//
+// CUIDADO 1: int dividido por int corta o decimal. 17 / 5 dá 3, e não 3.4.
+//            Para não perder o decimal, um dos dois precisa ser double: 17.0 / 5.
+// CUIDADO 2: = GUARDA um valor (km = 9500). == COMPARA dois valores (km == 9500).
+//
+// PRA QUE SERVE O RESTO (%): saber se um número é par (a % 2 == 0).
+// ----------------------------------------------------------------------
+
 // Aula 2 - Operadores (anotações de referência)
 public class Operadores {
     public static void main(String[] args) {

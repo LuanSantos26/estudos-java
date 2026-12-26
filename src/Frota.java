@@ -18,7 +18,7 @@
 // ----------------------------------------------------------------------
 
  class CaminhaoFrota {
-    String marca;      // aberto: qualquer um mexe////
+    String marca;      // aberto: qualquer um mexe
       String placa;      // aberto: qualquer um mexe
     private int km;    // TRANCADO: só a classe CaminhaoFrota mexe
 
@@ -35,18 +35,17 @@ public class Frota {      // outra classe: está FORA da CaminhaoFrota
         CaminhaoFrota c1 = new CaminhaoFrota("Scania", "ABC1D23", 152000);
         System.out.println(c1.marca + " - " + c1.placa);   // marca e placa estão abertas: funciona
 
-        // EXERCÍCIO 1 - ver o erro do private
-        // Tire as // da linha abaixo e rode (▶).
+        // EXERCÍCIO RESOLVIDO 1 - o erro do private
+        // Sem as // na linha abaixo, o programa nem roda:
          //c1.km = -500;
-        // O que deve acontecer: ERRO, com a mensagem "km has private access in CaminhaoFrota"
-         //(o km é privado dentro da CaminhaoFrota). Depois coloque as // de volta.
+        // ERRO: "km has private access in CaminhaoFrota" (a km é privada na CaminhaoFrota).
+         // Por quê: esta linha está na classe Frota, FORA da classe dona do campo.
 
-        // EXERCÍCIO 2 - trancar a placa
-        // Lá em cima, coloque private na frente de "String placa;".
-        // Rode de novo. Vai dar erro em c1.placa no println acima.
-        // Pergunta pra me responder: por que deu erro? (Dica: releia a tabela SEM/COM private.)
-        // Para continuar, volte a placa sem private. Depois, no Garagem.java,
-        // você aprende a ler um campo private do jeito certo: com getter.
+        // EXERCÍCIO RESOLVIDO 2 - trancar a placa
+        // Com private na frente de "String placa;", o erro aparece no println acima.
+        // Por quê: private não deixa MUDAR e também não deixa LER de fora.
+        // Para ler um campo private do jeito certo existe o getter:
+        // veja no Garagem.java.
 
         // RESULTADO ESPERADO (com as // no lugar):
         // Scania - ABC1D23

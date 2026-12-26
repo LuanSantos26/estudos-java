@@ -11,18 +11,19 @@
 // mas só o mecânico autorizado TROCA, e nunca para menos (setter com if).
 //
 // ----------------------------------------------------------------------
-// MODELO DE GETTER (copie o formato):
+// MODELO DE GETTER:
 //
-//     public int getKm() {      <- public: pode usar fora da classe
-//         return km;            <- int: tipo do valor que devolve
-//     }                         <- getKm: "get" + nome do campo
-//                               <- return: devolve o valor
+//     public int getKm() {   <- public: dá para usar de fora | int: tipo do que devolve
+//         return km;         <- entrega o valor do campo
+//     }
+//     O nome é "get" + nome do campo.
 //
-// MODELO DE SETTER (copie o formato):
+// MODELO DE SETTER:
 //
-//     public void setKm(int novaKm) {   <- void: não devolve nada
-//         km = novaKm;                  <- novaKm: o valor que chegou
-//     }                                 <- guarda no campo
+//     public void setKm(int novaKm) {   <- void: não devolve nada | novaKm: o valor que chegou
+//         km = novaKm;                  <- guarda o valor novo no campo
+//     }
+//     O nome é "set" + nome do campo.
 // ----------------------------------------------------------------------
 
 class CaminhaoGaragem {
@@ -34,24 +35,24 @@ class CaminhaoGaragem {
         this.km = km;
     }
 
-    // EXERCÍCIO 1 - getter da placa
-    // Crie um método que DEVOLVE a placa.
-    // Dica: igual ao modelo getKm, mas o tipo é String e o nome é getPlaca.
+    // EXERCÍCIO RESOLVIDO 1 - getter da placa
+    // Responde "qual é a placa?". O tipo é String porque a placa é texto.
+    // O método se chama getPlaca, mas o return entrega o CAMPO: placa.
     public String getPlaca() {
         return placa;
     }
-    // EXERCÍCIO 2 - getter da km
-    // Crie o método getKm() que DEVOLVE a km. (É o próprio modelo acima.)
+    // EXERCÍCIO RESOLVIDO 2 - getter da km
+    // Responde "qual é a km?". O tipo é int porque a km é número inteiro.
 
     public int getKm() {
         return km;
     }
 
-    // EXERCÍCIO 3 - setter da km COM CONFERÊNCIA
-    // Crie setKm(int novaKm). Ele deve:
-    //   - SE novaKm for maior ou igual à km atual  -> trocar: km = novaKm;
-    //   - SENÃO                                    -> mostrar "Hodômetro não pode voltar!"
-    // Dica: use if / else, igual na aula de troca de óleo.
+    // EXERCÍCIO RESOLVIDO 3 - setter da km COM CONFERÊNCIA
+    // É o funcionário do painel: confere antes de anotar.
+    //   - SE novaKm for maior ou igual à km atual  -> anota: km = novaKm;
+    //   - SENÃO                                    -> só avisa, e a km continua a mesma
+    // void: ele só FAZ a troca, não devolve nada. Por isso não tem return.
     public void setKm(int novaKm) {
         if (novaKm >= km) {
             km=novaKm;
@@ -65,16 +66,16 @@ public class Garagem {
     public static void main(String[] args) {
         CaminhaoGaragem c1 = new CaminhaoGaragem("ABC1D23", 152000);
 
-        // EXERCÍCIO 4 - testar
-        // Depois de fazer os exercícios 1, 2 e 3, tire as // das 4 linhas abaixo e rode (▶).
+        // EXERCÍCIO RESOLVIDO 4 - testar
+        // Aqui fora só dá para usar as "portas": getPlaca, getKm e setKm.
         System.out.println(c1.getPlaca() + " - " + c1.getKm());
-        c1.setKm(153000);   // km maior: deve ACEITAR
-        c1.setKm(100);      // km menor: deve mostrar o AVISO
+        c1.setKm(153000);   // km maior: ACEITA e anota
+        c1.setKm(100);      // km menor: RECUSA e mostra o aviso
         System.out.println("Km final: " + c1.getKm());
 
-        // RESULTADO ESPERADO NA TELA:
+        // RESULTADO NA TELA:
         // ABC1D23 - 152000
-        // Hodômetro não pode voltar!
+        // Hodômetro não pode voltar
         // Km final: 153000
     }
 }
